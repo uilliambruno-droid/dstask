@@ -1,0 +1,29 @@
+{
+  "fear_greed": {
+    "rows": 2644,
+    "start": "2018-02-01",
+    "end": "2025-05-02",
+    "classification_counts": {
+      "Fear": 781,
+      "Greed": 633,
+      "Extreme Fear": 508,
+      "Neutral": 396,
+      "Extreme Greed": 326
+    },
+    "missing_sentiment_value": 0
+  },
+  "trades": {
+    "rows": 211224,
+    "start": "2023-05-01",
+    "end": "2025-05-01",
+    "unique_accounts": 32,
+    "unique_coins": 246,
+    "non_zero_closed_pnl_rows": 104408,
+    "missing_timestamp_ist": 0
+  },
+  "temporal_overlap": {
+    "start": "2023-05-01",
+    "end": "2025-05-01",
+    "days": 732
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "status": "trained",
+  "train_rows": 360,
+  "test_rows": 120,
+  "mae": 64658.73112441009,
+  "r2": 0.08147765819583064,
+  "top_features": [
+    {
+      "feature": "num__trade_count",
+      "importance": 0.4033934186191096
+    },
+    {
+      "feature": "num__realized_win_rate",
+      "importance": 0.1538016393270166
+    },
+    {
+      "feature": "cat__top_coin_@107",
+      "importance": 0.12673892462839811
+    },
+    {
+      "feature": "num__unique_coins",
+      "importance": 0.06531809598825467
+    },
+    {
+      "feature": "num__volume_usd",
+      "importance": 0.05274450710110821
+    },
+    {
+      "feature": "num__sentiment_value_lag_3",
+      "importance": 0.03537329076386319
+    },
+    {
+      "feature": "num__fees_usd",
+      "importance": 0.035216385124689394
+    },
+    {
+      "feature": "num__sell_ratio",
+      "importance": 0.025241603417359874
+    },
+    {
+      "feature": "num__buy_ratio",
+      "importance": 0.023216354198743974
+    },
+    {
+      "feature": "num__sentiment_change_1d",
+      "importance": 0.022460656680343957
+    }
+  ]
+}
